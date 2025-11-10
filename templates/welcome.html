@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Bienvenue</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="welcome-container">
+        <header>
+            <h1>Bienvenue, Utilisateur Authentifié !</h1>
+            <p>Système 2FA Sécurisé - ECLLT</p>
+        </header>
+        <main>
+            <div class="card">
+                <h2>Accès Autorisé</h2>
+                <p>Vous avez passé avec succès l'authentification biométrique.</p>
+                <img src="https://via.placeholder.com/300x200?text=Secure+Access" alt="Icône sécurité">
+            </div>
+        </main>
+        <footer>
+            <a href="{{ url_for('login') }}">Déconnexion</a>
+        </footer>
+    </div>
+</body>
+</html>

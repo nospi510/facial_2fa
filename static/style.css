@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; background: linear-gradient(to right, #667eea, #764ba2); color: white; margin: 0; padding: 20px; }
+.container { max-width: 400px; margin: auto; background: rgba(255,255,255,0.1); padding: 20px; border-radius: 10px; }
+input, button { width: 100%; padding: 10px; margin: 10px 0; border: none; border-radius: 5px; }
+button { background: #4CAF50; color: white; cursor: pointer; }
+.error { color: #ff4444; }
+video { border-radius: 10px; display: block; margin: 10px auto; }
+.welcome-container { text-align: center; }
+.card { background: rgba(255,255,255,0.2); padding: 20px; border-radius: 10px; margin: 20px; }
+footer { margin-top: 20px; }
+a { color: #fff; text-decoration: none; }
+@media (max-width: 600px) { .container { padding: 10px; } }
