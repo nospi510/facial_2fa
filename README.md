@@ -1,10 +1,11 @@
 # Système d'Authentification Double Facteur avec Reconnaissance Faciale Biométrique
 
-[![EC2T](https://via.placeholder.com/800x200/0066cc/ffffff?text=Ecole+Centrale+des+Logiciels+Libres+et+de+Telecommunications)]  
+[![EC2T](https://ec2lt.sn)]  
 **Projet M2 - Intelligence Artificielle Appliquée**  
 *Développé dans le cadre du module IA Appliquée, École Centrale des Logiciels Libres et de Télécommunications (ECLT), RTN.sn*  
-**Date de rendu : 10/02/22025**  
 **Auteur : [Nick Alix SPINO]**  
+**Superviseur : [Mr. Ismaïla FALL]**  
+
 **Projet choisi : Projet 3 - Système d’authentification double facteur avec reconnaissance faciale biométrique**
 
 ## Description
